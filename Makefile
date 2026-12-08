@@ -3,7 +3,7 @@
 .DEFAULT_GOAL := build
 
 audit:
-	@pnpm audit --fix update
+	@pnpm audit
 
 build:
 	@pnpm run build
